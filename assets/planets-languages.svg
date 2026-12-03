@@ -11,8 +11,8 @@
     </g>
         <text x="54" y="66" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">TypeScript</text>
         <rect x="210" y="56" width="550" height="10" rx="5" fill="#131824" />
-        <rect x="210" y="56" width="468" height="10" rx="5" fill="#3178c6" />
-        <text x="832" y="66" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">85%</text>
+        <rect x="210" y="56" width="462" height="10" rx="5" fill="#3178c6" />
+        <text x="832" y="66" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">84%</text>
       </g>
 
       <g>
@@ -30,36 +30,36 @@
       <g>
         
     <g transform="translate(36, 126)">
-      <rect x="-8.5" y="-8.5" width="17" height="17" rx="4" fill="#663399" />
-      <text x="0" y="3" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="9.520000000000001" font-weight="800">3</text>
+      <rect x="-8.5" y="-8.5" width="17" height="17" rx="4" fill="#f1e05a" />
+      <text x="0" y="3" text-anchor="middle" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="9.520000000000001" font-weight="800">JS</text>
     </g>
-        <text x="54" y="130" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">CSS</text>
+        <text x="54" y="130" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">JavaScript</text>
         <rect x="210" y="120" width="550" height="10" rx="5" fill="#131824" />
-        <rect x="210" y="120" width="11" height="10" rx="5" fill="#663399" />
-        <text x="832" y="130" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">2%</text>
+        <rect x="210" y="120" width="17" height="10" rx="5" fill="#f1e05a" />
+        <text x="832" y="130" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">3%</text>
       </g>
 
       <g>
         
     <g transform="translate(36, 158)">
-      <rect x="-8.5" y="-8.5" width="17" height="17" rx="4" fill="#e34c26" />
-      <text x="0" y="3" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="9.520000000000001" font-weight="800">5</text>
+      <rect x="-8.5" y="-8.5" width="17" height="17" rx="4" fill="#663399" />
+      <text x="0" y="3" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="9.520000000000001" font-weight="800">3</text>
     </g>
-        <text x="54" y="162" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">HTML</text>
+        <text x="54" y="162" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">CSS</text>
         <rect x="210" y="152" width="550" height="10" rx="5" fill="#131824" />
-        <rect x="210" y="152" width="11" height="10" rx="5" fill="#e34c26" />
+        <rect x="210" y="152" width="11" height="10" rx="5" fill="#663399" />
         <text x="832" y="162" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">2%</text>
       </g>
 
       <g>
         
     <g transform="translate(36, 190)">
-      <rect x="-8.5" y="-8.5" width="17" height="17" rx="4" fill="#f1e05a" />
-      <text x="0" y="3" text-anchor="middle" fill="#0f172a" font-family="system-ui, -apple-system, sans-serif" font-size="9.520000000000001" font-weight="800">JS</text>
+      <rect x="-8.5" y="-8.5" width="17" height="17" rx="4" fill="#e34c26" />
+      <text x="0" y="3" text-anchor="middle" fill="#ffffff" font-family="system-ui, -apple-system, sans-serif" font-size="9.520000000000001" font-weight="800">5</text>
     </g>
-        <text x="54" y="194" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">JavaScript</text>
+        <text x="54" y="194" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="600">HTML</text>
         <rect x="210" y="184" width="550" height="10" rx="5" fill="#131824" />
-        <rect x="210" y="184" width="11" height="10" rx="5" fill="#f1e05a" />
+        <rect x="210" y="184" width="11" height="10" rx="5" fill="#e34c26" />
         <text x="832" y="194" text-anchor="end" fill="#64748b" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">2%</text>
       </g>
 </svg>
